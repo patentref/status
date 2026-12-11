@@ -1,14 +1,14 @@
 {
- "t": "2026-12-10T08:02:32Z",
+ "t": "2026-12-11T01:26:53Z",
  "ok": true,
  "status": 200,
- "ms": 493.3,
+ "ms": 432.7,
  "attempts": 1,
  "keyed": {
   "status": 200,
-  "ms": 482.5
+  "ms": 374.4
  },
- "data_version": "20261201.1",
- "code_version": "b179495",
+ "data_version": "20261208.1",
+ "code_version": "2b5419a",
  "runner": "github-actions-Linux"
 }
