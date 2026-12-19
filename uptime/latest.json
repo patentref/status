@@ -1,12 +1,12 @@
 {
- "t": "2026-12-19T13:03:56Z",
+ "t": "2026-12-19T17:34:57Z",
  "ok": true,
  "status": 200,
- "ms": 474.5,
+ "ms": 456.2,
  "attempts": 1,
  "keyed": {
   "status": 200,
-  "ms": 401.0
+  "ms": 391.3
  },
  "data_version": "20261215.2",
  "code_version": "8c0a5b8",
